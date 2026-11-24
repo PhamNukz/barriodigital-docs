@@ -5,6 +5,18 @@ referencia para el resto del proyecto.
 
 - [Hallazgos-Operacion.md](Hallazgos-Operacion.md) — lo que apareció al desplegar y correr el sistema de verdad, y las correcciones a lo que otros docs daban por bueno.
 
+## Prueba 3 — Kafka (EP5 encargo + EP6 presentación)
+
+Etapa actual: tópicos, productores, consumidores, manejo de errores y un administrador de Kafka, sin afectar lo que ya hace RabbitMQ.
+EP5 puntúa el código; la rúbrica de EP6 es 100% Kafka y además repite el checklist de demo de EP4.
+
+| Archivo | Qué encontrar ahí |
+|---|---|
+| [`Cumplimiento-Prueba3.md`](Cumplimiento-Prueba3.md) | **Punto por punto de las dos pautas, con el estado actual y su evidencia, el diseño objetivo (tópicos, eventos, kafkaadmin) y el backlog por sesión** |
+| [`Conceptos-Kafka-Prueba3.md`](Conceptos-Kafka-Prueba3.md) | Los conceptos nuevos (particiones, ISR, consumer groups, retención, DLT, AdminClient, lag…), con dónde están hoy en el código o dónde irán |
+| [`Requisitos de la Prueba/Pauta_Encargo_Prueba3.md`](Requisitos%20de%20la%20Prueba/Pauta_Encargo_Prueba3.md) | Pauta EP5 transcrita (9 indicadores) |
+| [`Requisitos de la Prueba/Pauta_Presentacion_Prueba3.md`](Requisitos%20de%20la%20Prueba/Pauta_Presentacion_Prueba3.md) | Pauta EP6 transcrita (checklist de demo + 9 indicadores) |
+
 ## Prueba 2 — RabbitMQ (EP3 encargo + EP4 presentación)
 
 Etapa actual: incorporar colas, exchanges y DLQs para tareas asíncronas.
@@ -41,5 +53,6 @@ implementado, EP4 lo demostrado en vivo).
   `ms-barriodigital-notify`, `ms-barriodigital-audit`, `ms-barriodigital-report`
   — microservicios Spring Boot
 - `ms-barriodigital-rabbitadmin` — plano de control de RabbitMQ (Prueba 2)
+- `ms-barriodigital-kafkaadmin` — plano de control de Kafka (Prueba 3, por crear)
 - `barriodigital-infra` — Docker Compose por EC2 (`apps/`, `mq/`, `kafka/`)
 - `barriodigital-docs` — este repo
