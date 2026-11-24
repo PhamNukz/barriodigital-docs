@@ -1,0 +1,3 @@
+# Archivos del IDE (IntelliJ / WebStorm): son de cada maquina, no del repo.
+.idea/
+*.iml
