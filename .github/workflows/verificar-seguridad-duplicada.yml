@@ -21,7 +21,8 @@ jobs:
       - name: Clonar los 6 microservicios que validan JWT
         run: |
           for r in ms-barriodigital-bff ms-barriodigital-requests ms-barriodigital-catalog \
-                   ms-barriodigital-audit ms-barriodigital-report ms-barriodigital-rabbitadmin; do
+                   ms-barriodigital-audit ms-barriodigital-report ms-barriodigital-rabbitadmin \
+                   ms-barriodigital-notify; do
             git clone --depth 1 -q https://github.com/${{ github.repository_owner }}/$r.git "$r"
           done
 
